@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "bf17cf9acf5b9d46b59c23c3",
+  "owner": "m5edqakt",
+  "repo": "page-f3d8a209dd644f5817138f74",
+  "title": "青云梯",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f3d8a209dd644f5817138f74",
+      "a": "青云梯",
+      "b": "",
+      "entity": "青云梯",
+      "brand": "青云梯",
+      "separator": "",
+      "path": "index.html",
+      "hash": "73ff5cd33d0e0d264f7dfe42c449778d16dab0f332edcbeb4606c491b1024a03",
+      "content": {
+        "keyword1": "青云梯",
+        "keyword2": "",
+        "primary_entity": "青云梯",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "青云梯提供机场订阅与VPN网络加速服务，支持多端客户端下载。访问青云梯官网了解套餐方案、操作说明和常见问题，轻松配置梯子实现稳定跨境连接。",
+          "AI_DESCRIPTION": "青云梯提供机场订阅与VPN网络加速服务，支持多端客户端下载。访问青云梯官网了解套餐方案、操作说明和常见问题，轻松配置梯子实现稳定跨境连接。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f3f4f6;color:#111827;font-size:16px;line-height:1.65}.wrap{max-width:680px;margin:0 auto;padding:10px 14px}header{background:#fff;border-bottom:1px solid #e5e7eb;margin-bottom:12px}.nav{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:10px 0}.nav a{display:inline-block;color:#6d28d9;text-decoration:none;font-size:13px;padding:5px 10px;background:#f5f3ff;border-radius:6px}.card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px;margin-bottom:12px}h1{font-size:1.55rem;color:#5b21b6;margin-bottom:10px;font-weight:700}h2{font-size:1.2rem;color:#6d28d9;margin-bottom:12px}h3{font-size:0.98rem;margin-bottom:4px;color:#1f2937}p{color:#4b5563;margin-bottom:8px;font-size:15px}.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}.mini{background:#faf5ff;border:1px solid #ede9fe;border-radius:8px;padding:12px}.steps{display:flex;flex-direction:column;gap:10px}.step{display:flex;gap:10px;align-items:flex-start}.num{flex-shrink:0;width:26px;height:26px;background:#7c3aed;color:#fff;border-radius:50%;font-size:13px;display:flex;align-items:center;justify-content:center;font-weight:600}details{background:#fff;border:1px solid #e5e7eb;border-radius:8px;margin-bottom:8px}summary{padding:12px 14px;font-weight:600;color:#5b21b6;cursor:pointer;font-size:15px;list-style:none}summary::-webkit-details-marker{display:none}details p{padding:0 14px 12px;margin:0}footer{text-align:center;padding:16px 14px 24px;color:#6b7280;font-size:13px}#faq h2{margin-bottom:8px}#faq>p{margin-bottom:12px}</style><header><div class=\"wrap\"><ul class=\"nav\"><li><a href=\"#\">首页</a></li><li><a href=\"#intro\">简介</a></li><li><a href=\"#scenes\">场景</a></li><li><a href=\"#guide\">指南</a></li><li><a href=\"#plans\">套餐</a></li><li><a href=\"#clients\">下载</a></li><li><a href=\"#faq\">问答</a></li></ul></div></header><main class=\"wrap\"><div class=\"card\" id=\"intro\"><h1>青云梯 官方网站</h1><p>青云梯提供机场订阅与网络加速服务，帮助用户更便捷地访问国际内容。无论是远程办公、在线学习还是日常浏览，都可通过订阅线路并配合客户端完成连接。本站集中展示套餐信息、客户端下载入口以及详细操作说明与常见问题。</p></div><section class=\"card\" id=\"scenes\"><h2>使用场景</h2><div class=\"scenes\"><div class=\"mini\"><h3>远程办公</h3><p>视频会议、云盘同步与跨境协作时保持连接稳定。</p></div><div class=\"mini\"><h3>学习研究</h3><p>访问学术网站、在线课程及海外文献资料。</p></div><div class=\"mini\"><h3>影音娱乐</h3><p>观看国际流媒体、直播与音乐平台内容。</p></div><div class=\"mini\"><h3>日常上网</h3><p>浏览社交媒体、新闻资讯与各类海外服务。</p></div></div></section><section class=\"card\" id=\"guide\"><h2>操作说明</h2><p>按照以下步骤即可完成青云梯的配置与使用：</p><div class=\"steps\"><div class=\"step\"><span class=\"num\">1</span><div><h3>浏览并订阅套餐</h3><p>在套餐方案区域查看当前可选方案，选择后完成订阅。</p></div></div><div class=\"step\"><span class=\"num\">2</span><div><h3>下载对应客户端</h3><p>前往客户端下载区域，根据手机或电脑系统获取软件。</p></div></div><div class=\"step\"><span class=\"num\">3</span><div><h3>导入订阅链接</h3><p>将订阅地址粘贴到客户端并更新，获取可用线路。</p></div></div><div class=\"step\"><span class=\"num\">4</span><div><h3>选择节点连接</h3><p>挑选合适线路开启连接，即可开始加速访问。</p></div></div></div></section><section class=\"card\" id=\"plans\"><h2>套餐方案</h2><p>以下为当前可订阅方案，请根据自身使用需求选择。</p>{{PLANS_HTML}}</section><section class=\"card\" id=\"clients\"><h2>客户端下载</h2><p>青云梯可配合主流代理客户端使用，请选择与您设备匹配的版本进行下载与导入。</p>{{CLIENTS_HTML}}</section><section id=\"faq\"><h2>常见问题</h2><p>点击问题即可展开详细说明，覆盖从入门到使用中的常见疑惑。</p><details><summary>青云梯是什么服务？</summary><p>青云梯是面向个人用户的网络加速与机场订阅服务。完成套餐订阅后，您将获得订阅链接，可在各类客户端中导入使用，从而访问国际网站与应用。</p></details><details><summary>如何开始使用青云梯？</summary><p>先在本页查看套餐并完成订阅，接着下载适合您设备的客户端，将订阅链接导入并更新节点，最后选择线路开启连接即可。</p></details><details><summary>青云梯客户端在哪里下载？</summary><p>请直接查看本页的客户端下载区域，其中列出了常用平台的获取方式。下载安装后按客户端提示添加订阅即可，无需寻找额外地址。</p></details><details><summary>手机和电脑都能用吗？</summary><p>可以。青云梯支持通过兼容客户端在桌面系统和移动设备上使用，导入订阅的流程基本一致，具体选项见下载模块。</p></details><details><summary>连接不稳定或失败怎么处理？</summary><p>建议先更新订阅获取最新线路，然后尝试切换其他节点。同时确认客户端已是较新版本，并检查本地网络是否对代理有限制。</p></details><details><summary>使用青云梯需要注意哪些事项？</summary><p>请遵守所在国家或地区的法律法规，仅将服务用于正当用途。妥善保管订阅链接，避免分享给他人导致账号异常。</p></details></section></main><footer class=\"wrap\"><p>青云梯 · 机场订阅与网络加速服务</p></footer>",
+          "hash": "1a38a731e4e586e07548810c699f3e2a747c8dc2f654a956582c81750f7e1b2c",
+          "seo": {
+            "title": "青云梯官网 - VPN梯子网络加速与机场订阅客户端下载",
+            "keywords": "青云梯,青云梯官网,青云梯VPN,青云梯机场,青云梯下载,梯子,网络加速,加速器,客户端下载,机场订阅",
+            "description": "青云梯提供机场订阅与VPN网络加速服务，支持多端客户端下载。访问青云梯官网了解套餐方案、操作说明和常见问题，轻松配置梯子实现稳定跨境连接。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "pyemzf.cn",
+    "host": "zh.pyemzf.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "pyemzf.cn",
+      "url": "https://pyemzf.cn/",
+      "label": "TiZiCloud",
+      "apex": "pyemzf.cn",
+      "kind": null,
+      "identity": "apcx3nqcm/page-5914befa56c8bd423cea41e3"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "9c2864fc7d7608e424bfb366ccdf74d8822534193aeb4618e9cab7b256bf2838",
+    "sitemap.xml": "a4bbaaf0ce8987cd626148d8a41108e5cd3e261c4b1292b8fea3f2f0101e7a7a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "cde6825f4fff8e386a872491a149f229b0b032f80b7b9b8ad1154fb0769cccdd",
+    "robots.txt": "0ec4d139c2228bd00ad37a3e255b4ec25f1b778db290204dbe0ab36bd869ac13",
+    "cd43dd5688d76eff1e5dd0ff261df96d.txt": "541b6fa4ac31d323adf04828ee2e5ecfa620e347af3fee92d3a4818a6af3fe48"
+  },
+  "revision": "0c36325d4579f9fbbf1cb9297a807d757fbfb5cc979ceb7b6641971358c3b951"
+}
